@@ -1,0 +1,13 @@
+{
+  "name": "Ecs20140526",
+  "scope": "alibabacloud",
+  "version": "0.0.1",
+  "main": "./main.tea",
+  "libraries": {
+    "OpenApi": "alibabacloud:OpenApiV2:*",
+    "GatewayClient": "alibabacloud:GatewayPOPV2:*"
+  },
+  "releases": {
+    "ts": "@alicloud/ecs20140526:^1.0.0"
+  }
+}

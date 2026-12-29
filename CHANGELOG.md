@@ -1,5 +1,8 @@
 # ChangeLog
 
+## 2.1.5 - 2026-12-28
+- Include the installed SDK version and endpoint source in the User-Agent of generated OpenAPI clients. Preserve SemVer build metadata and compatibility with older OpenAPI Core versions.
+
 ## 2.1.4 - 2025-08-06
 
 - Fixed import error.
