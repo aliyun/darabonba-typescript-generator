@@ -1,0 +1,17 @@
+init(config: Config);
+
+model Config = {}
+
+model OpenApiRequest = {}
+
+model Params = {
+  action: string,
+  version: string,
+  protocol: string,
+  pathname: string,
+  method: string,
+  authType: string,
+  style: string,
+  reqBodyType: string,
+  bodyType: string
+}

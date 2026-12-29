@@ -1,0 +1,9 @@
+{
+  "scope": "alibabacloud",
+  "name": "OpenApi",
+  "version": "0.1.0",
+  "main": "./openapi.dara",
+  "releases": {
+    "ts": "@alicloud/openapi-core:1.0.11"
+  }
+}

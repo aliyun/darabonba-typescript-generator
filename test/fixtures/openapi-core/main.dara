@@ -1,0 +1,28 @@
+import OpenApi;
+
+extends OpenApi;
+
+init(config: OpenApi.Config) {
+  super(config);
+}
+
+function buildParams(): OpenApi.Params {
+  var request = new OpenApi.OpenApiRequest{};
+  return new OpenApi.Params{
+    action = 'DescribeTest',
+    version = '2020-01-01',
+    protocol = 'HTTP',
+    pathname = '/',
+    method = 'POST',
+    authType = 'Anonymous',
+    style = 'RPC',
+    reqBodyType = 'formData',
+    bodyType = 'json'
+  };
+}
+
+model CoreReferences = {
+  config: OpenApi.Config,
+  request: OpenApi.OpenApiRequest,
+  params: OpenApi.Params
+}
